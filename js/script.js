@@ -140,13 +140,13 @@ function checkWin() {
         if (!guessed.includes(answer[i])) {
             allFound = false;
         }
-        if (allFound) {
-            message.textContent = '정답입니다. 잘했어요'
-            message.className = 'message win'
-            winCount = winCount + 1
-            endGame();
-        }
     }
+   if (allFound) {
+      message.textContent = '정답입니다. 잘했어요'
+      message.className = 'message win'
+      winCount = winCount + 1
+      endGame();
+   }
 }
 
 function checkLose() {
